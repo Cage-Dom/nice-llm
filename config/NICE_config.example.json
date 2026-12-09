@@ -1,0 +1,16 @@
+{
+  "omophub": {
+    "api_key": "",
+    "search_term": "diabetes",
+    "page_size": 20,
+    "domain_id": null,
+    "vocabularies": {
+      "SNOMED": "SNOMED CT",
+      "ICD10": "ICD-10 (WHO)"
+    }
+  },
+  "umls": {
+    "UMLS_expand": "yes",
+    "api_key": ""
+  }
+}
